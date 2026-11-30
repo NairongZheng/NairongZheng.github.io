@@ -35,6 +35,7 @@
 </div>
 </div>
 
+- `arXiv 2026` [Bathys: Advancing Deep Search Agents](https://arxiv.org/abs/2611.32660), Zixuan Chen, Shengyou Yuan, Nang Yuan, Ming Ma, Zelin Xiao, Lin Zhou, Siyuan Luo, Jiaqi Su, Chengrui Wu, Tiankuo Yao, **Nairong Zheng**, Cong Pang, Jiapeng Luo
 - `arXiv 2026` [ISE: An Execution-Grounded Recipe for Multi-Turn OS-Agent Trajectories](https://arxiv.org/abs/2606.11520), Siyuan Luo, **Nairong Zheng**, Lin Zhou, Tiankuo Yao, Shengyou Yuan, Haojia Yu, Cong Pang, Jiapeng Luo, Lewei Lu
 - `Remote Sensing 2025` [Graph-Based Few-Shot Learning for Synthetic Aperture Radar Automatic Target Recognition with Alternating Direction Method of Multipliers](https://www.mdpi.com/2072-4292/17/7/1179), Jing Jin, Zitai Xu, **Nairong Zheng**, Feng Wang
 - `Remote Sensing 2023` [DSSFN: A dual-stream self-attention fusion network for effective hyperspectral image classification](https://www.mdpi.com/2072-4292/15/15/3701), Zian Yang, **Nairong Zheng**, Feng Wang
